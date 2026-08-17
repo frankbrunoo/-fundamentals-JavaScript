@@ -1,0 +1,849 @@
+{
+  "gerado_em": "2026-08-17T19:30:54.908Z",
+  "fonte": "Catálogo público Topclima (topclima.com.br) + fórmula técnica Área × pé-direito × trocas/h",
+  "produtos": [
+    {
+      "id": "top-12-home",
+      "sku": "TOP-12-HOME",
+      "nome": "Aquecedor e Climatizador 2 em 1 TOP 12 Home",
+      "linha": "home_office",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 859,
+      "area_catalogo_max_m2": 12,
+      "potencia_w": 1100,
+      "consumo_kwh": null,
+      "motor_cv": null,
+      "reservatorio_l": 9.3,
+      "peso_kg": 6.2,
+      "dimensoes": {
+        "externas_axlxp_cm": "75x28x25",
+        "saida_ar": "21,5x25cm",
+        "embalagem_axlxp_cm": "83x34x31"
+      },
+      "discreto": false,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-12/",
+      "especificacoes": {
+        "voltagem": "110/220 V"
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 14,
+      "area_recomendada_max_m2": 19,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 12,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-12/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 14,
+        "area_tecnica_max_m2": 19,
+        "ach_equivalente_catalogo": 23.9,
+        "nota": "O “até 12 m²” do catálogo equivale a ~23.9 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-30-home",
+      "sku": "TOP-30-HOME",
+      "nome": "Climatizador TOP 30 Home",
+      "linha": "home_office",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 3000,
+      "area_catalogo_max_m2": 30,
+      "potencia_w": 160,
+      "consumo_kwh": null,
+      "motor_cv": null,
+      "reservatorio_l": 30,
+      "peso_kg": 14.5,
+      "dimensoes": {
+        "externas_axlxp_cm": "93x49x35",
+        "saida_ar": "38,5x49cm",
+        "embalagem_axlxp_cm": "100x60x40"
+      },
+      "discreto": false,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-30/",
+      "especificacoes": {
+        "voltagem": "110/220 V"
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 50,
+      "area_recomendada_max_m2": 67,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 30,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-30/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 50,
+        "area_tecnica_max_m2": 67,
+        "ach_equivalente_catalogo": 33.3,
+        "nota": "O “até 30 m²” do catálogo equivale a ~33.3 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-50-home",
+      "sku": "TOP-50-HOME",
+      "nome": "Climatizador TOP 50 Home",
+      "linha": "home_office",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 5500,
+      "area_catalogo_max_m2": 50,
+      "potencia_w": 260,
+      "consumo_kwh": null,
+      "motor_cv": null,
+      "reservatorio_l": 63,
+      "peso_kg": 23,
+      "dimensoes": {
+        "externas_axlxp_cm": "125x61x46",
+        "saida_ar": "45x45cm",
+        "embalagem_axlxp_cm": "129x68x53"
+      },
+      "discreto": false,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-50/",
+      "especificacoes": {
+        "inmetro": true,
+        "voltagem": "110/220 V"
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 92,
+      "area_recomendada_max_m2": 122,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 50,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-50/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 92,
+        "area_tecnica_max_m2": 122,
+        "ach_equivalente_catalogo": 36.7,
+        "nota": "O “até 50 m²” do catálogo equivale a ~36.7 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-60-portatil",
+      "sku": "CT-TOP60",
+      "nome": "Climatizador TOP 60 Portátil",
+      "linha": "portatil",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 7000,
+      "area_catalogo_max_m2": 60,
+      "potencia_w": 150,
+      "consumo_kwh": null,
+      "motor_cv": null,
+      "reservatorio_l": 70,
+      "peso_kg": 35,
+      "dimensoes": {
+        "externas_axlxp_cm": "135x83x56",
+        "saida_ar": "62x66cm",
+        "embalagem_axlxp_cm": "132x85x57"
+      },
+      "discreto": false,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-60/",
+      "especificacoes": {
+        "voltagem": "110/220 V"
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 117,
+      "area_recomendada_max_m2": 156,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 60,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-60/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 117,
+        "area_tecnica_max_m2": 156,
+        "ach_equivalente_catalogo": 38.9,
+        "nota": "O “até 60 m²” do catálogo equivale a ~38.9 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-150-portatil",
+      "sku": "TOP-150-PORT",
+      "nome": "Climatizador TOP 150 Portátil",
+      "linha": "portatil",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 22000,
+      "area_catalogo_max_m2": 150,
+      "potencia_w": 750,
+      "consumo_kwh": 0.75,
+      "motor_cv": null,
+      "reservatorio_l": 120,
+      "peso_kg": 58,
+      "dimensoes": {
+        "externas_axlxp_cm": "171x111x69",
+        "saida_ar": "85x85cm",
+        "embalagem_axlxp_cm": "172x113x69"
+      },
+      "discreto": false,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": "cinza",
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-150/",
+      "especificacoes": {},
+      "ativo": true,
+      "area_recomendada_min_m2": 367,
+      "area_recomendada_max_m2": 489,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 150,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-150/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 367,
+        "area_tecnica_max_m2": 489,
+        "ach_equivalente_catalogo": 48.9,
+        "nota": "O “até 150 m²” do catálogo equivale a ~48.9 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-150-portatil-preto",
+      "sku": "TOP-150-PORT-PRETO",
+      "nome": "Climatizador TOP 150 Portátil Preto",
+      "linha": "portatil",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 22000,
+      "area_catalogo_max_m2": 150,
+      "potencia_w": 750,
+      "consumo_kwh": 0.75,
+      "motor_cv": null,
+      "reservatorio_l": 120,
+      "peso_kg": 58,
+      "dimensoes": {
+        "externas_axlxp_cm": "171x111x69",
+        "saida_ar": "85x85cm"
+      },
+      "discreto": false,
+      "indica_automatico": false,
+      "variante_de": "top-150-portatil",
+      "cor": "preto",
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-150/",
+      "especificacoes": {},
+      "ativo": true,
+      "area_recomendada_min_m2": 367,
+      "area_recomendada_max_m2": 489,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 150,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-150/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 367,
+        "area_tecnica_max_m2": 489,
+        "ach_equivalente_catalogo": 48.9,
+        "nota": "O “até 150 m²” do catálogo equivale a ~48.9 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-300-portatil",
+      "sku": "TOP-300-PORT",
+      "nome": "Climatizador TOP 300 Portátil",
+      "linha": "portatil",
+      "tipo": "climatizador",
+      "instalacao": "portatil",
+      "vazao_m3h": 30000,
+      "area_catalogo_max_m2": 300,
+      "potencia_w": 800,
+      "consumo_kwh": 0.8,
+      "motor_cv": null,
+      "reservatorio_l": 220,
+      "peso_kg": 102,
+      "dimensoes": {
+        "externas_axlxp_cm": "195x158x80",
+        "saida_ar": "102x95cm",
+        "embalagem_axlxp_cm": "195x165x97"
+      },
+      "discreto": false,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-300/",
+      "especificacoes": {},
+      "ativo": true,
+      "area_recomendada_min_m2": 500,
+      "area_recomendada_max_m2": 667,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 300,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top-300/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 500,
+        "area_tecnica_max_m2": 667,
+        "ach_equivalente_catalogo": 33.3,
+        "nota": "O “até 300 m²” do catálogo equivale a ~33.3 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-160-se",
+      "sku": "TOP-160-SE",
+      "nome": "Climatizador TOP 160 SE",
+      "linha": "parede",
+      "tipo": "climatizador",
+      "instalacao": "parede",
+      "vazao_m3h": 22000,
+      "area_catalogo_max_m2": 160,
+      "potencia_w": 1180,
+      "consumo_kwh": 1.1,
+      "motor_cv": 1.5,
+      "reservatorio_l": null,
+      "peso_kg": 90,
+      "dimensoes": {
+        "externas_axlxp_cm": "90x102x106",
+        "saida_ar": "69x69x19cm",
+        "embalagem_axlxp_cm": "120x150x110"
+      },
+      "discreto": true,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top160/",
+      "especificacoes": {
+        "niveis_ventilacao": 30,
+        "swing": true
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 367,
+      "area_recomendada_max_m2": 489,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 160,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-topclima-top160/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 367,
+        "area_tecnica_max_m2": 489,
+        "ach_equivalente_catalogo": 45.8,
+        "nota": "O “até 160 m²” do catálogo equivale a ~45.8 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-220-teto",
+      "sku": "TOP-220-TETO",
+      "nome": "Climatizador TOP 220 Teto",
+      "linha": "teto",
+      "tipo": "climatizador",
+      "instalacao": "teto",
+      "vazao_m3h": 22000,
+      "area_catalogo_max_m2": 150,
+      "potencia_w": 1545,
+      "consumo_kwh": 1.54,
+      "motor_cv": 2,
+      "reservatorio_l": null,
+      "peso_kg": 50,
+      "dimensoes": {
+        "externas_axlxp_cm": "98x110x110",
+        "saida_ar": "66x66cm",
+        "embalagem_axlxp_cm": "120x110x135"
+      },
+      "discreto": true,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-top-220-teto/",
+      "especificacoes": {
+        "niveis_ventilacao": 30
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 367,
+      "area_recomendada_max_m2": 489,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 150,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-top-220-teto/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 367,
+        "area_tecnica_max_m2": 489,
+        "ach_equivalente_catalogo": 48.9,
+        "nota": "O “até 150 m²” do catálogo equivale a ~48.9 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-300-teto",
+      "sku": "TOP-300-TETO",
+      "nome": "Climatizador TOP 300 Teto",
+      "linha": "teto",
+      "tipo": "climatizador",
+      "instalacao": "teto",
+      "vazao_m3h": 30000,
+      "area_catalogo_max_m2": 250,
+      "potencia_w": 3045,
+      "consumo_kwh": 3.04,
+      "motor_cv": 4,
+      "reservatorio_l": null,
+      "peso_kg": 82,
+      "dimensoes": {
+        "externas_axlxp_cm": "112x125x125",
+        "saida_ar": "77x77cm",
+        "embalagem_axlxp_cm": "135x145x145"
+      },
+      "discreto": true,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-top-300-teto/",
+      "especificacoes": {
+        "niveis_ventilacao": 30
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 500,
+      "area_recomendada_max_m2": 667,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 250,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-top-300-teto/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 500,
+        "area_tecnica_max_m2": 667,
+        "ach_equivalente_catalogo": 40,
+        "nota": "O “até 250 m²” do catálogo equivale a ~40 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-450-pro",
+      "sku": "TOP-450-PRO",
+      "nome": "Climatizador TOP 450 PRO",
+      "linha": "pro_parede",
+      "tipo": "climatizador",
+      "instalacao": "parede",
+      "vazao_m3h": 45000,
+      "area_catalogo_max_m2": 400,
+      "potencia_w": 1185,
+      "consumo_kwh": 1.18,
+      "motor_cv": 1.5,
+      "reservatorio_l": null,
+      "peso_kg": 140,
+      "dimensoes": {
+        "externas_axlxp_cm": "153x173x123",
+        "saida_ar": "138x138x40cm",
+        "embalagem_axlxp_cm": "168x188x130"
+      },
+      "discreto": true,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": "cinza",
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-top-450-pro/",
+      "especificacoes": {
+        "niveis_ventilacao": 40
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 750,
+      "area_recomendada_max_m2": 1000,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 400,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-top-450-pro/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 750,
+        "area_tecnica_max_m2": 1000,
+        "ach_equivalente_catalogo": 37.5,
+        "nota": "O “até 400 m²” do catálogo equivale a ~37.5 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-450-pro-preto",
+      "sku": "TOP-450-PRO-PRETO",
+      "nome": "Climatizador TOP 450 PRO Preto",
+      "linha": "pro_parede",
+      "tipo": "climatizador",
+      "instalacao": "parede",
+      "vazao_m3h": 45000,
+      "area_catalogo_max_m2": 400,
+      "potencia_w": 1185,
+      "consumo_kwh": 1.18,
+      "motor_cv": 1.5,
+      "reservatorio_l": null,
+      "peso_kg": 140,
+      "dimensoes": {
+        "externas_axlxp_cm": "153x173x123",
+        "saida_ar": "138x138x40cm"
+      },
+      "discreto": true,
+      "indica_automatico": false,
+      "variante_de": "top-450-pro",
+      "cor": "preto",
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-top-450-pro/",
+      "especificacoes": {
+        "niveis_ventilacao": 40
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 750,
+      "area_recomendada_max_m2": 1000,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 400,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-top-450-pro/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 750,
+        "area_tecnica_max_m2": 1000,
+        "ach_equivalente_catalogo": 37.5,
+        "nota": "O “até 400 m²” do catálogo equivale a ~37.5 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-610-pro",
+      "sku": "TOP-610-PRO",
+      "nome": "Climatizador TOP 610 PRO",
+      "linha": "pro_parede",
+      "tipo": "climatizador",
+      "instalacao": "parede",
+      "vazao_m3h": 61000,
+      "area_catalogo_max_m2": 500,
+      "potencia_w": 1585,
+      "consumo_kwh": 1.58,
+      "motor_cv": 2,
+      "reservatorio_l": null,
+      "peso_kg": 146,
+      "dimensoes": {
+        "externas_axlxp_cm": "153x173x123",
+        "saida_ar": "138x138x40cm",
+        "embalagem_axlxp_cm": "168x188x130"
+      },
+      "discreto": true,
+      "indica_automatico": true,
+      "variante_de": null,
+      "cor": "cinza",
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-top-610-pro/",
+      "especificacoes": {
+        "niveis_ventilacao": 40
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 1017,
+      "area_recomendada_max_m2": 1356,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 500,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-top-610-pro/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 1017,
+        "area_tecnica_max_m2": 1356,
+        "ach_equivalente_catalogo": 40.7,
+        "nota": "O “até 500 m²” do catálogo equivale a ~40.7 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "top-610-pro-preto",
+      "sku": "TOP-610-PRO-PRETO",
+      "nome": "Climatizador TOP 610 PRO Preto",
+      "linha": "pro_parede",
+      "tipo": "climatizador",
+      "instalacao": "parede",
+      "vazao_m3h": 61000,
+      "area_catalogo_max_m2": 500,
+      "potencia_w": 1585,
+      "consumo_kwh": 1.58,
+      "motor_cv": 2,
+      "reservatorio_l": null,
+      "peso_kg": 146,
+      "dimensoes": {
+        "externas_axlxp_cm": "153x173x123",
+        "saida_ar": "138x138x40cm"
+      },
+      "discreto": true,
+      "indica_automatico": false,
+      "variante_de": "top-610-pro",
+      "cor": "preto",
+      "url_catalogo": "https://topclima.com.br/produto/climatizador-top-610-pro/",
+      "especificacoes": {
+        "niveis_ventilacao": 40
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": 1017,
+      "area_recomendada_max_m2": 1356,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": 500,
+        "fonte_catalogo": "https://topclima.com.br/produto/climatizador-top-610-pro/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": 1017,
+        "area_tecnica_max_m2": 1356,
+        "ach_equivalente_catalogo": 40.7,
+        "nota": "O “até 500 m²” do catálogo equivale a ~40.7 trocas/h a 3 m de pé-direito (conforto evaporativo). A faixa técnica usa 15–20/h (renovação comercial) e portanto cobre área maior."
+      }
+    },
+    {
+      "id": "exaustor-top-210",
+      "sku": "EX-TOP-210",
+      "nome": "Exaustor TOP 210 – 100x100cm",
+      "linha": "exaustor",
+      "tipo": "exaustor",
+      "instalacao": "parede",
+      "vazao_m3h": null,
+      "area_catalogo_max_m2": null,
+      "potencia_w": null,
+      "consumo_kwh": null,
+      "motor_cv": null,
+      "reservatorio_l": null,
+      "peso_kg": null,
+      "dimensoes": {
+        "saida_ar": "100x100cm"
+      },
+      "discreto": false,
+      "indica_automatico": false,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/shop/",
+      "especificacoes": {
+        "tamanho": "100x100cm"
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": null,
+      "area_recomendada_max_m2": null,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": null,
+        "fonte_catalogo": "https://topclima.com.br/shop/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": null,
+        "area_tecnica_max_m2": null,
+        "ach_equivalente_catalogo": null,
+        "nota": "Sem vazão ou área de catálogo para cruzar as faixas."
+      }
+    },
+    {
+      "id": "exaustor-top-440",
+      "sku": "EX-TOP-440",
+      "nome": "Exaustor TOP 440 – 138x138cm",
+      "linha": "exaustor",
+      "tipo": "exaustor",
+      "instalacao": "parede",
+      "vazao_m3h": null,
+      "area_catalogo_max_m2": null,
+      "potencia_w": null,
+      "consumo_kwh": null,
+      "motor_cv": null,
+      "reservatorio_l": null,
+      "peso_kg": null,
+      "dimensoes": {
+        "saida_ar": "138x138cm"
+      },
+      "discreto": false,
+      "indica_automatico": false,
+      "variante_de": null,
+      "cor": null,
+      "url_catalogo": "https://topclima.com.br/shop/",
+      "especificacoes": {
+        "tamanho": "138x138cm"
+      },
+      "ativo": true,
+      "area_recomendada_min_m2": null,
+      "area_recomendada_max_m2": null,
+      "area_origem": {
+        "catalogo_fabricante_max_m2": null,
+        "fonte_catalogo": "https://topclima.com.br/shop/",
+        "formula": "vazao_m3h / (pe_direito_m × trocas_por_hora)",
+        "premissas_faixa_tecnica": {
+          "pe_direito_m": 3,
+          "trocas_comercial_min": 15,
+          "trocas_comercial_max": 20
+        },
+        "area_tecnica_min_m2": null,
+        "area_tecnica_max_m2": null,
+        "ach_equivalente_catalogo": null,
+        "nota": "Sem vazão ou área de catálogo para cruzar as faixas."
+      }
+    }
+  ],
+  "precos_venda": [
+    {
+      "id": "pv-top-12",
+      "produto_id": "top-12-home",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 667.36,
+      "preco_parcelado": 688,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": "Preço público do site Topclima (ago/2026). Substituir pelo PDF mensal.",
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-top-30",
+      "produto_id": "top-30-home",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 1345.39,
+      "preco_parcelado": 1387,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": "Listagem da loja. Há variação vs. página do produto.",
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-top-50",
+      "produto_id": "top-50-home",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 2754.8,
+      "preco_parcelado": 2840,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-top-60",
+      "produto_id": "top-60-portatil",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 3258.23,
+      "preco_parcelado": 3359,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-top-150",
+      "produto_id": "top-150-portatil",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 6077.05,
+      "preco_parcelado": 6265,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-top-150-p",
+      "produto_id": "top-150-portatil-preto",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 6077.05,
+      "preco_parcelado": 6265,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-top-160",
+      "produto_id": "top-160-se",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 9151.95,
+      "preco_parcelado": 9435,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-ex-210",
+      "produto_id": "exaustor-top-210",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 3642.35,
+      "preco_parcelado": 3755,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    },
+    {
+      "id": "pv-ex-440",
+      "produto_id": "exaustor-top-440",
+      "versao": 1,
+      "vigente_de": "2026-08-01",
+      "vigente_ate": null,
+      "preco_vista": 5039.15,
+      "preco_parcelado": 5195,
+      "parcelas": 10,
+      "origem": "catalogo_site",
+      "arquivo_pdf": null,
+      "observacao": null,
+      "created_at": "2026-08-01T00:00:00.000Z"
+    }
+  ],
+  "precos_aluguel": [],
+  "pendencias": [
+    "Tabela de preços de ALUGUEL (ainda não enviada)",
+    "Validar faixas de m² (campo area_origem em cada produto)",
+    "Confirmar se exaustores entram no motor automático para áreas > 500 m² (hoje: não)"
+  ]
+}

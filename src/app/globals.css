@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0b1f33;
+  --navy-2: #123047;
+  --cyan: #1aa7b0;
+  --cyan-2: #14848c;
+  --ice: #f3f7fa;
+  --line: #d7e2ea;
+  --ink: #1c2b38;
+  --muted: #5b6b78;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-cyan: var(--cyan);
+  --color-ice: var(--ice);
+  --font-sans: var(--font-geist-sans);
+}
+
+body {
+  background: var(--ice);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(11, 31, 51, 0.04);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 0.6rem 1rem;
+  transition: 0.15s ease;
+}
+
+.btn-primary {
+  background: var(--cyan);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--cyan-2);
+}
+
+.btn-ghost {
+  background: white;
+  border: 1px solid var(--line);
+  color: var(--navy);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+  background: white;
+  color: var(--ink);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid rgba(26, 167, 176, 0.35);
+  border-color: var(--cyan);
+}
+
+label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
